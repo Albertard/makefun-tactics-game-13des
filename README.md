@@ -1,8 +1,8 @@
 # Kilnfall Banner — turn-based tactics
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-turn--based%20tactics%20bounty-orange)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600)
-[![license MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
-[![plays offline](https://img.shields.io/badge/plays-offline%20in%20Chrome-blue)](game/index.html)
+[![make.fun · best-turn-based-tactics-game-20261213-1600](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/Albertard/makefun-tactics-game-13des/rank.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/Albertard/makefun-tactics-game-13des/reward.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
 
 A complete, original turn-based tactics campaign that runs from static files
 in a desktop browser with no network request. Entry for the make.fun bounty
